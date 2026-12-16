@@ -1,0 +1,9 @@
+- `artwork/tvos-home-screen.png` — uploaded source `1000530046.png`
+- `artwork/fire-tv-stick-8k-plus.png` — uploaded source `1000529975.png`
+- `artwork/fire-tv-stick-4k-plus.png` — uploaded source `1000529972.png`
+- `artwork/fire-tv-launcher-screen.webp` — uploaded source `1000530005.webp`
+- `artwork/youtube-reference.png` — uploaded source `1000530019.png`
+- `artwork/neon-tv-app-icon.png` — uploaded source `1000529915.png`
+- `artwork/neon-tv-launcher-promo-1.webp` — uploaded source `1000529916.png`
+- `artwork/neon-tv-launcher-promo-2.webp` — uploaded source `1000529917.png`
+- `artwork/apple-tv-prime-video-icon.webp` — uploaded source `1000529899.png`
