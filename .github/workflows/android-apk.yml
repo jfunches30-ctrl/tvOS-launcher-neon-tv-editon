@@ -19,13 +19,14 @@ jobs:
           gradle-version: '8.9'
       - name: Build APK
         run: gradle assembleDebug
-      - name: Prepare named APK and ZIP
+      - name: Prepare APK and complete source ZIP
         run: |
-          mkdir -p dist
+          mkdir -p dist/source
           cp app/build/outputs/apk/debug/app-debug.apk dist/tvOS-Launcher-Neon-TV-Edition-1.6.0.apk
+          cp -R app build.gradle settings.gradle gradle.properties README.md artwork .github dist/source/
           cd dist
-          zip tvOS-Launcher-Neon-TV-Edition-1.6.0.zip tvOS-Launcher-Neon-TV-Edition-1.6.0.apk
-      - name: Upload APK and ZIP as separate workflow files
+          zip -r tvOS-Launcher-Neon-TV-Edition-1.6.0.zip source
+      - name: Upload APK and source ZIP
         uses: actions/upload-artifact@v4
         with:
           name: tvOS-Launcher-Neon-TV-Edition-1.6.0-Downloads
