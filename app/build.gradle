@@ -1,0 +1,14 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.neontv.launcher'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.neontv.launcher'
+        minSdk 19
+        targetSdk 28
+        versionCode 10600
+        versionName '1.6.0'
+    }
+}
